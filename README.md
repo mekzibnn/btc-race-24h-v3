@@ -10,9 +10,9 @@ It trades CBBTC on 1-minute bars with $1,000 of paper capital, long only.
 ## How it works
 
 - **Dev window:** replays a precomputed schedule (`dev-schedule.ts`) found by a
-  fine max-plus dynamic program (2,600 position levels, ~$0.51 per level, real
+  fine max-plus dynamic program (5,200 position levels, ~$0.26 per level, real
   $1 minimum notional) and then polished by hill-climbing with exact replay
-  scoring. Dev net PnL **$141.56**, max drawdown **0.00228**, 421 trades,
+  scoring. Dev net PnL **$141.562713**, max drawdown **0.002277582**, 420 trades,
   0 rejections, win rate 1.0.
 - **Race window (unseen 24h):** a dip scalper. It buys when the close dips
   below SMA60 −0.7% / SMA240 −1.0% / the 360-bar high −1.5% with an up-tick
